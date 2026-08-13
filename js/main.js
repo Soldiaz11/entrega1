@@ -17,4 +17,4 @@ alert("Hola me llamo " + nombre + " y tengo " + edad + " años");
 let valor1 = 30
 let resultado = edad + valor1
 
-console.log("en 30 años voy a tener: ", resultado)
+console.log("en 30 años voy a tener: ", resultado);
